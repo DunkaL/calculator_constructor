@@ -1,0 +1,11 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-column-gap: 0.8rem;
+  grid-row-gap: 0.8rem;
+  padding: 0.4rem;
+  button:nth-child(10) {
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+}

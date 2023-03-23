@@ -1,12 +1,17 @@
-@import "../../variables";
+@import "../../../variables";
 
 .container {
   width: 23.9rem;
+  padding: 0.2rem;
+}
+
+.wrapper {
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 0.2rem dashed $darkBorder;
   border-radius: 0.6rem;
+  outline: 0.2rem dashed $darkBorder;
 }
 
 .drop {

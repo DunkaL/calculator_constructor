@@ -1,0 +1,9 @@
+.container {
+  width: 24rem;
+}
+
+.wrapper {
+  &:not(:last-child) {
+    margin-bottom: 0.8rem;
+  }
+}

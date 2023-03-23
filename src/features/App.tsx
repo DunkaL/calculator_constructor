@@ -1,23 +1,26 @@
-import React from "react";
-import { DndProvider } from "react-dnd";
-import { HTML5Backend } from "react-dnd-html5-backend";
-import { Palette, Canvas } from "./components";
+import React, { useState } from "react";
+import { Palette, Canvas, Calculator } from "./components";
 import { Toggle } from "./elements";
-
 import styles from "./App.module.scss";
 
 const App: React.FC = () => {
+  const [toggle, setToggle] = useState(true);
+
   return (
     <div className={styles.container}>
       <div className={styles.Toggle}>
-        <Toggle />
+        <Toggle state={toggle} setState={setToggle} />
       </div>
-      <div className={styles.Constructor}>
-        <DndProvider backend={HTML5Backend}>
+      {!toggle ? (
+        <div className={styles.Constructor}>
           <Palette />
           <Canvas />
-        </DndProvider>
-      </div>
+        </div>
+      ) : (
+        <div className={styles.Runtime}>
+          <Calculator />
+        </div>
+      )}
     </div>
   );
 };

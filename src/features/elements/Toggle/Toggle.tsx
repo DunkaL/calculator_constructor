@@ -33,9 +33,12 @@ const iconQuotationMarks = (
   </svg>
 );
 
-const Toggle: React.FC = () => {
-  const [state, setState] = React.useState<boolean>(false);
+interface Props {
+  state: boolean;
+  setState: (bool: boolean) => void;
+}
 
+const Toggle: React.FC<Props> = ({ state, setState }) => {
   return (
     <div className={styles.container}>
       <button

@@ -1,4 +1,5 @@
-import Canvas from "./Canvas/Canvas";
-import Palette from "./Palette/Palette";
+import Calculator from "./Calculator/Calculator";
+import Canvas from "./Constructor/Canvas/Canvas";
+import Palette from "./Constructor/Palette/Palette";
 
-export { Canvas, Palette };
+export { Canvas, Palette, Calculator };
