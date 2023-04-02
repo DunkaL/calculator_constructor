@@ -7,11 +7,15 @@ interface Props {
   color?: "outlineLight" | "primary";
   classes?: string;
   active?: boolean;
+  click?: () => void;
 }
 
-const Button: React.FC<Props> = ({ title, color = "outlineLight", classes, active }) => {
+const Button: React.FC<Props> = ({ title, color = "outlineLight", classes, active, click }) => {
   return (
-    <button className={cs(styles.button, styles[color], classes, { [styles.hover]: active })}>
+    <button
+      className={cs(styles.button, styles[color], classes, { [styles.hover]: active })}
+      onClick={click}
+    >
       {title}
     </button>
   );
