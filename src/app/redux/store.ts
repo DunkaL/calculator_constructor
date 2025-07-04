@@ -1,7 +1,10 @@
 import { configureStore, ThunkAction, Action } from "@reduxjs/toolkit";
+import calculatorReducer from "./slise/calculatorSlice";
 
 export const store = configureStore({
-  reducer: {}
+  reducer: {
+    calculator: calculatorReducer
+  }
 });
 
 export type AppDispatch = typeof store.dispatch;
