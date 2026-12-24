@@ -39,6 +39,4 @@ src/
 └── index.tsx                 — entry point
 ```
 
-## Getting started
-
 Requires Node.js (tested on 22.16.0) and yarn.
